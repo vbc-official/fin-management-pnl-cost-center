@@ -1,0 +1,17 @@
+{
+  "name": "fin-management-pnl-cost-center",
+  "displayName": "Thiết kế Báo cáo Lãi/Lỗ quản trị (Management P&L) theo trung tâm chi phí",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fin-management-pnl-cost-center",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế Báo cáo Lãi/Lỗ quản trị (Management P&L) theo trung tâm chi phí - Chuyển đổi báo cáo tài chính thuế truyền thống thành hệ thống Báo cáo Kết quả kinh | AI Skill Tài chính DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fin-management-pnl-cost-center cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fin-management-pnl-cost-center"
+  ]
+}
